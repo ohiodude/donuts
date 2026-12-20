@@ -1,0 +1,7 @@
+{
+  "required": false,
+  "package": "com.donut.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["GameRendererMixin", "CameraMixin", "EntityMixin", "KeyMappingMixin", "ItemInHandRendererMixin", "LivingEntityMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
